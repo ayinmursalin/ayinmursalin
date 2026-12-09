@@ -28,8 +28,6 @@ These days I'm also building small Windows apps, Claude Code tooling, and learni
 | --- | --- |
 | [**youtube-mp3-downloader**](https://github.com/ayinmursalin/youtube-mp3-downloader) | WinUI 3 / .NET app that saves YouTube audio as tagged MP3s, with batch and playlist support |
 | [**agent-crew**](https://github.com/ayinmursalin/agent-crew) | Claude Code plugin for multi-agent delivery: parallel worktrees, reviewer agents and a live board |
-| [**Belajar Kanji Jepang**](https://github.com/ayinmursalin/ayinmursalin.github.io) | Website for learning Japanese kanji |
-| [**csui**](https://github.com/ayinmursalin/csui) | Creativijaya UI, a Flutter component package |
 | [**flutter-bloc-skeleton**](https://github.com/ayinmursalin/flutter-bloc-skeleton) | Starter template for Flutter apps using BLoC |
 | [**image-watermarking**](https://github.com/ayinmursalin/image-watermarking) | DWT-DCT digital image watermarking in JavaFX, tested against geometric and removal attacks |
 
