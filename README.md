@@ -49,3 +49,10 @@ These days I'm also building small Windows apps, Claude Code tooling, and learni
     <img src="https://streak-stats.demolab.com/?user=ayinmursalin&hide_border=true&background=00000000&disable_animations=true" alt="GitHub streak">
   </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayinmursalin/ayinmursalin/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/ayinmursalin/ayinmursalin/output/github-snake.svg" alt="Contribution snake">
+  </picture>
+</p>
