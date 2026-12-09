@@ -1,24 +1,53 @@
-# 💫 About Me:
-Software Engineer with over five years of experience developing Native Android App, Hybrid Mobile App with Flutter, and Rest API with Laravel/Lumen and Python Flask.<br><br>I have experience working on many type of projects such as Online Learning App, Mobile Banking App, Remote Attendance App, E-Commerce and more.
+<h1 align="center">Hi, I'm Ayin 👋</h1>
 
+<p align="center">
+  <b>Mobile Engineer</b> · Android &amp; Flutter · Palembang, Indonesia
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ayinmursalin) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ayinmursalin) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ayinmursalin) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ayinmursalin) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat-square&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=flat-square&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=flat-square&logo=javafx&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat-square&logo=vuedotjs&logoColor=%234FC08D) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat-square&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=Flutter&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat-square&logo=apache&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat-square&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat-square&logo=Adobe%20Lightroom&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat-square&logo=notion&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat-square&logo=jira&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=Arduino&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat-square&logo=Trello&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=flat-square&logo=swagger&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=flat-square&logo=Gradle&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ayinmursalin&theme=nord&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ayinmursalin&theme=nord&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ayinmursalin&theme=nord&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ayinmursalin&theme=nord&no-frame=true&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ayinmursalin&limit=5&theme=nord&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://linkedin.com/in/ayinmursalin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://creativijaya.my.id"><img src="https://img.shields.io/badge/Website-creativijaya.my.id-24292F?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://x.com/ayinmursalin"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://instagram.com/ayinmursalin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://facebook.com/ayinmursalin"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ayinmursalin&icon=5&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### About me
+
+I've spent 5+ years building **native Android apps** and **cross-platform apps with Flutter**, plus the
+REST APIs behind them (Laravel/Lumen, Flask). I've shipped e-learning, mobile banking, remote attendance
+and e-commerce apps.
+
+These days I'm also building small Windows apps, Claude Code tooling, and learning game dev with Unity.
+
+### What I've been building
+
+| Project | What it is |
+| --- | --- |
+| [**youtube-mp3-downloader**](https://github.com/ayinmursalin/youtube-mp3-downloader) | WinUI 3 / .NET app that saves YouTube audio as tagged MP3s, with batch and playlist support |
+| [**agent-crew**](https://github.com/ayinmursalin/agent-crew) | Claude Code plugin for multi-agent delivery: parallel worktrees, reviewer agents and a live board |
+| [**Belajar Kanji Jepang**](https://github.com/ayinmursalin/ayinmursalin.github.io) | Website for learning Japanese kanji |
+| [**csui**](https://github.com/ayinmursalin/csui) | Creativijaya UI, a Flutter component package |
+| [**flutter-bloc-skeleton**](https://github.com/ayinmursalin/flutter-bloc-skeleton) | Starter template for Flutter apps using BLoC |
+| [**image-watermarking**](https://github.com/ayinmursalin/image-watermarking) | DWT-DCT digital image watermarking in JavaFX, tested against geometric and removal attacks |
+
+### Tech I work with
+
+<table>
+  <tr><td><b>Mobile</b></td><td><img src="https://skillicons.dev/icons?i=kotlin,java,dart,flutter,androidstudio" height="40"></td></tr>
+  <tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=php,laravel,python,flask,cs,dotnet" height="40"></td></tr>
+  <tr><td><b>Web</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,vue,html,css" height="40"></td></tr>
+  <tr><td><b>Data &amp; infra</b></td><td><img src="https://skillicons.dev/icons?i=firebase,supabase,postgres,mysql,sqlite,docker,gradle" height="40"></td></tr>
+  <tr><td><b>Also</b></td><td><img src="https://skillicons.dev/icons?i=figma,postman,git,unity,tensorflow,arduino,cpp" height="40"></td></tr>
+</table>
+
+### Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ayinmursalin&theme=github-dark-blue&hide_border=true&background=00000000&disable_animations=true">
+    <img src="https://streak-stats.demolab.com/?user=ayinmursalin&hide_border=true&background=00000000&disable_animations=true" alt="GitHub streak">
+  </picture>
+</p>
